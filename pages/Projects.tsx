@@ -21,7 +21,7 @@ const MY_PROJECTS: Project[] = [
     category: 'Web App',
     description: 'A high-energy gaming landing page featuring immersive 3D character showcases and dynamic background animations.',
     technologies: ['React', 'Three.js', 'GSAP', 'Tailwind'],
-    imageUrl: 'pages/images/frtenit.jpg', // REPLACE THIS WITH THE FORTNITE IMAGE
+    imageUrl: 'https://i.ibb.co/mVHNcVLH/eenshot.jpg', // REPLACE THIS WITH THE FORTNITE IMAGE
     liveUrl: 'https://eclipse-1-25ur.vercel.app/', // CHANGE THIS LINK
     repoUrl: 'https://github.com/sofyan-ahmed511/FORTINTE_DON.git',
     featured: true,
@@ -32,7 +32,7 @@ const MY_PROJECTS: Project[] = [
     category: 'Web App',
     description: 'A modern e-commerce dashboard featuring trending products, cart management, and a clean Arabic UI layout.',
     technologies: ['Next.js', 'Redux', 'Tailwind', 'Stripe'],
-    imageUrl: 'pages/images/ecommers.jpg', // REPLACE WITH SOFYAN STORE IMAGE
+    imageUrl: 'https://i.ibb.co/F4ZSsFRM/img-2.jpg', // REPLACE WITH SOFYAN STORE IMAGE
     liveUrl: 'https://new-store-hlew.vercel.app/', // CHANGE THIS LINK
     repoUrl: 'https://github.com/sofyan-ahmed511/sofyan-amazon.git',
     featured: true,
@@ -43,7 +43,7 @@ const MY_PROJECTS: Project[] = [
     category: 'Design',
     description: 'Luxury furniture showcase with elegant typography and smooth parallax scrolling effects for interior design.',
     technologies: ['Vue.js', 'Nuxt', 'SCSS', 'WebGL'],
-    imageUrl: 'pages/images/ecommers-5.jpg', // REPLACE WITH LUMA IMAGE
+    imageUrl: 'https://i.ibb.co/5WFV3jbb/Sharereenshot.jpg', // REPLACE WITH LUMA IMAGE
     liveUrl: 'https://vase-shop-1ap5.vercel.app/', // CHANGE THIS LINK
     repoUrl: 'https://github.com/sofyan-ahmed511/NIKE-DIGITAL-EDITION.git',
     featured: true,
@@ -54,7 +54,7 @@ const MY_PROJECTS: Project[] = [
     category: 'Web App',
     description: 'A dark-themed digital marketplace with vibrant purple nebula aesthetics and glassmorphism UI elements.',
     technologies: ['React', 'Framer Motion', 'Styled Comp'],
-    imageUrl: 'pages/images/ecommers-3.jpg', // REPLACE WITH NEBULA IMAGE
+    imageUrl: 'https://i.ibb.co/ns131nR4/Shared-Screnshot.jpg', // REPLACE WITH NEBULA IMAGE
     liveUrl: 'https://e-shopper-virtual-store-fdns.vercel.app/', // CHANGE THIS LINK
     repoUrl: 'https://github.com/sofyan-ahmed511/e-shopper---Virtual-Store-.git',
     featured: true,
@@ -65,7 +65,7 @@ const MY_PROJECTS: Project[] = [
     category: 'Design',
     description: 'A developer personal brand site featuring a 3D green cube hero section and dark mode aesthetic.',
     technologies: ['Next.js', 'Three.js', 'R3F', 'TypeScript'],
-    imageUrl: 'pages/images/ecommers-4.jpg', // REPLACE WITH DEVXPERT IMAGE
+    imageUrl: 'https://i.ibb.co/MyJw1r8Q/Shared-Screenshot.jpg', // REPLACE WITH DEVXPERT IMAGE
     liveUrl: 'https://vase-shop-ikx7.vercel.app/', // CHANGE THIS LINK
     repoUrl: 'https://github.com/sofyan-ahmed511/Vase_shop.git',
     featured: true,
@@ -76,7 +76,7 @@ const MY_PROJECTS: Project[] = [
     category: 'Web App',
     description: 'Corporate agency website "Code the Tomorrow" with clean white/green gradients and floating particle networks.',
     technologies: ['React', 'Particles.js', 'Tailwind'],
-    imageUrl: 'pages/images/ecommers-6.jpg', // REPLACE WITH DEVALPHA IMAGE
+    imageUrl: 'https://i.ibb.co/sd3RnpZz/Shared-Scrshot.jpg', // REPLACE WITH DEVALPHA IMAGE
     liveUrl: 'https://e-commerce-api-uci3.vercel.app/', // CHANGE THIS LINK
     repoUrl: 'https://github.com/sofyan-ahmed511/e-commerce-2.git',
     featured: true,
@@ -87,7 +87,7 @@ const MY_PROJECTS: Project[] = [
     category: 'Design',
     description: 'A minimalist bold typography showcase focusing on brand identity and editorial layout design.',
     technologies: ['HTML5', 'CSS3', 'GSAP'],
-    imageUrl: 'pages/images/prtfol-green.jpg', // REPLACE WITH SOFYAN TYPO IMAGE
+    imageUrl: 'https://i.ibb.co/Y7t6VMtC/prtfol-img.jpg', // REPLACE WITH SOFYAN TYPO IMAGE
     liveUrl: 'https://portfolio-qdrb.vercel.app/', // CHANGE THIS LINK
     repoUrl: 'https://github.com/sofyan-ahmed511/Portfolio.git',
     featured: true,
@@ -98,7 +98,7 @@ const MY_PROJECTS: Project[] = [
     category: 'Web App',
     description: 'An eco-friendly e-commerce shop for house plants with clean white space and green accents.',
     technologies: ['Shopify', 'Liquid', 'JavaScript'],
-    imageUrl: 'pages/images/ecommers-2.jpg', // REPLACE WITH PLANT IMAGE
+    imageUrl: 'https://i.ibb.co/2YcgpCc6/img-3.jpg', // REPLACE WITH PLANT IMAGE
     liveUrl: 'https://accessories-gallery-wheat.vercel.app/', // CHANGE THIS LINK
     repoUrl: 'https://github.com/sofyan-ahmed511/Accessories-gallery.git',
     featured: true,
@@ -109,7 +109,7 @@ const MY_PROJECTS: Project[] = [
     category: 'Web App',
     description: 'Fashion retail landing page highlighting "Express Yourself" trending items with bold product photography.',
     technologies: ['React', 'Commerce.js', 'Stripe'],
-    imageUrl: 'pages/images/ecommers7.jpg', // REPLACE WITH E-SHOPPER IMAGE
+    imageUrl: 'https://i.ibb.co/p61tSZcv/nshot.jpg', // REPLACE WITH E-SHOPPER IMAGE
     liveUrl: 'https://the-second-store.vercel.app/', // CHANGE THIS LINK
     repoUrl: 'https://github.com/sofyan-ahmed511/The-second-store.git',
     featured: true,
@@ -120,7 +120,7 @@ const MY_PROJECTS: Project[] = [
     category: 'Mobile',
     description: 'High-fidelity product landing page for Apple wearables, featuring dark mode and neon accent glows.',
     technologies: ['Next.js', 'Framer Motion', 'Tailwind'],
-    imageUrl: 'pages/images/portfolio-teem.jpg', // REPLACE WITH APPLE IMAGE
+    imageUrl: 'https://i.ibb.co/Tx6yV00D/Sharecreenshot.jpg', // REPLACE WITH APPLE IMAGE
     liveUrl: 'https://dev-alpha-7-rt54.vercel.app/', // CHANGE THIS LINK
     repoUrl: 'https://github.com/sofyan-ahmed511/DevAlpha-7.git',
     featured: true,
