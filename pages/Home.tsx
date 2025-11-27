@@ -545,7 +545,7 @@ const Home: React.FC = () => {
               >
                 <div className="relative w-full aspect-[16/10] rounded-3xl overflow-hidden shadow-lg group-hover:shadow-2xl transition-all duration-500 border border-gray-200 dark:border-white/5 mb-8">
                   <div className="absolute inset-0 bg-slate-900/0 group-hover:bg-slate-900/30 transition-all z-10 duration-500"></div>
-                  <img src='pages/images/ecommers-5.jpg' alt={project.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <img src='https://i.ibb.co/5WFV3jbb/Sharereenshot.jpg' alt={project.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                   <Link to="/projects" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-20 h-20 bg-white/20 backdrop-blur-md border border-white/30 rounded-full flex items-center justify-center opacity-0 scale-50 group-hover:opacity-100 group-hover:scale-100 transition-all duration-500">
                     <ArrowUpRight size={32} className="text-white" />
                   </Link>
